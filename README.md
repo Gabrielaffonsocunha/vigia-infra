@@ -148,4 +148,4 @@ Esses itens são propostas de evolução e ainda não fazem parte do laboratóri
 
 ## Autor
 
-**Gabriel Afonso** — Infraestrutura de TI, observabilidade e automação.
+**Gabriel Affonso** — Infraestrutura de TI, observabilidade e automação.
