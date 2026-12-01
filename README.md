@@ -51,6 +51,12 @@ As regras configuradas são:
 
 As regras são avaliadas e ficam disponíveis no Prometheus. O repositório **não configura entrega de notificações externas**.
 
+## Demonstração rápida
+
+Depois de iniciar a stack, abra o dashboard **Vigia Infra** no Grafana e confira os dados de sondagem HTTP e do Node Exporter. No Prometheus, consulte `probe_success` para disponibilidade e `probe_duration_seconds` para latência. Compare os sinais com os limites em `prometheus/rules/availability.yml` e use o [runbook](docs/runbook.md) para orientar a triagem.
+
+Os alvos que vêm configurados são exemplos públicos. A regra de indisponibilidade espera 2 minutos e a de latência alta, 5 minutos. As regras ficam no Prometheus; este laboratório não envia notificações externas.
+
 ## Executar localmente
 
 ### Requisitos
